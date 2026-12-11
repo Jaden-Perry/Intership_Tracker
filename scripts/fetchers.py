@@ -149,6 +149,7 @@ def fetch_workday(
     job_base: str = None,
     title_must_contain: str = None,
     search_texts: list = None,
+    search_page_caps: dict = None,
 ) -> FetchResult:
     """title_must_contain is a client-side safety net for shared-tenant Workday
     boards (e.g. Greenhill postings living inside Mizuho's feed, PGIM inside
@@ -163,12 +164,24 @@ def fetch_workday(
 
     # Big boards (e.g. Wells Fargo, 1,500+ jobs) can't be read in full within
     # the page cap, so a firm may list several search terms; results are unioned.
-    candidates, seen_urls = [], set()
-    for term in (search_texts or [search_text]):
-        for c in _workday_search(api_url, job_base, term, title_must_contain):
-            if c["url"] not in seen_urls:
-                seen_urls.add(c["url"])
-                candidates.append(c)
+    # search_page_caps limits broad terms: results come back by relevance, so a
+    # term matching hundreds of jobs only needs its first few pages.
+    found, throttled = [], False
+    try:
+        for term in (search_texts or [search_text]):
+            max_pages = (search_page_caps or {}).get(term, 30)
+            _workday_search(api_url, job_base, term, title_must_contain, found, max_pages)
+    except requests.HTTPError as e:
+        # Blocked partway through: keep what was read (so new postings still
+        # alert) rather than throwing the whole firm away.
+        if e.response is None or e.response.status_code != 429 or not found:
+            raise
+        throttled = True
+
+    candidates = list({c["url"]: c for c in found}.values())
+    if throttled:
+        return FetchResult(candidates, low_confidence=True,
+                           note="Workday cut the read off partway (429), so only some listings were checked.")
     return FetchResult(candidates)
 
 
@@ -191,14 +204,15 @@ def _workday_post(api_url, body):
         time.sleep(wait)
 
 
-def _workday_search(api_url, job_base, search_text, title_must_contain):
-    candidates = []
+def _workday_search(api_url, job_base, search_text, title_must_contain, candidates, max_pages):
+    """Appends matches to `candidates` page by page, so the caller keeps them
+    even if a later page raises."""
     offset = 0
     limit = 20
     total = None  # locked from the first page only — Workday's "total" has been
     # observed to flake to 0 on a later page in the same pagination sequence,
     # which would otherwise silently truncate the results early.
-    while total is None or offset < min(total, 600):  # safety cap
+    while total is None or offset < min(total, max_pages * limit):
         body = {"appliedFacets": {}, "limit": limit, "offset": offset, "searchText": search_text}
         resp = _workday_post(api_url, body)
         resp.raise_for_status()
@@ -227,8 +241,6 @@ def _workday_search(api_url, job_base, search_text, title_must_contain):
                 continue
             candidates.append({"title": title, "url": job_base + path, "location": p.get("locationsText", "")})
         offset += limit
-
-    return candidates
 
 
 def fetch_oracle_hcm(host: str, site: str, us_only: bool = True) -> FetchResult:
@@ -353,6 +365,7 @@ def fetch_for_firm(fetch_cfg: dict) -> FetchResult:
             job_base=fetch_cfg.get("job_base"),
             title_must_contain=fetch_cfg.get("title_must_contain"),
             search_texts=fetch_cfg.get("search_texts"),
+            search_page_caps=fetch_cfg.get("search_page_caps"),
         )
     if ftype == "oracle_hcm_api":
         return fetch_oracle_hcm(fetch_cfg["host"], fetch_cfg["site"], fetch_cfg.get("us_only", True))

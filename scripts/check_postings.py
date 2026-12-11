@@ -31,6 +31,22 @@ STATUS_LABELS = {
 }
 
 
+# Workday throttles GitHub's servers (HTTP 429) when every Workday firm is read
+# every hour, so each run reads only a few of them, least recently tried first.
+# With ~19 Workday firms each comes up about every 4 hours (at hourly runs).
+WORKDAY_FIRMS_PER_RUN = 5
+
+
+def is_workday(firm: dict) -> bool:
+    return firm["fetch"]["type"] == "workday_api"
+
+
+def pick_workday_batch(firms: list, last_attempt: dict) -> set:
+    workday = [f for f in firms if is_workday(f)]
+    workday.sort(key=lambda f: last_attempt.get(f["id"], ""))  # never tried first
+    return {f["id"] for f in workday[:WORKDAY_FIRMS_PER_RUN]}
+
+
 def now_iso() -> str:
     return datetime.now(timezone.utc).isoformat(timespec="seconds")
 
@@ -90,9 +106,22 @@ def main():
     new_postings = []
     firm_status = []
     unverified_firm_ids = set()  # firms we couldn't read cleanly this run
+    last_attempt = state.setdefault("workday_last_attempt", {})
+    workday_batch = pick_workday_batch(firms, last_attempt)
+    previous_status = {s["firm"]: s for s in state.get("firm_status", [])}
 
     for firm in firms:
         firm_id, name, category = firm["id"], firm["name"], firm["category"]
+        if is_workday(firm):
+            if firm_id not in workday_batch and name in previous_status:
+                # Not this firm's turn: carry its last result forward untouched.
+                previous = previous_status[name]
+                firm_status.append(previous)
+                if previous["status"] in ("error", "low_confidence"):
+                    unverified_firm_ids.add(firm_id)
+                continue
+            last_attempt[firm_id] = run_time
+
         result = None
         error = None
         try:
@@ -109,7 +138,7 @@ def main():
             unverified_firm_ids.add(firm_id)
             firm_status.append({
                 "firm": name, "status": "low_confidence",
-                "detail": "Page returned little content — scrape may be incomplete; verify config/firms.json URL.",
+                "detail": result.note or "Page returned little content — scrape may be incomplete; verify config/firms.json URL.",
                 "checked_at": run_time,
             })
         else:

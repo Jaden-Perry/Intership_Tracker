@@ -1,7 +1,8 @@
 # Internship Tracker
 
 Checks bulge bracket, elite boutique/middle market, asset management, and
-wealth management career pages hourly (40 firms; private equity was dropped)
+wealth management career pages hourly (40 firms; private equity was dropped;
+firms on Workday take turns, about every 4 hours, to avoid being rate-limited)
 for new sophomore- and junior-eligible internship postings, with equity
 research roles tagged "Equity Research" on the dashboard and in alert emails, emails an alert when something new shows up, and publishes a
 dashboard via GitHub Pages. Also sends a daily "markets brief" email —

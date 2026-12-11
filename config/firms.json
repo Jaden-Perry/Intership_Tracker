@@ -68,7 +68,10 @@
         "Summer Analyst",
         "Sophomore",
         "Insights Program"
-      ]
+      ],
+      "search_page_caps": {
+        "Insights Program": 2
+      }
     },
     "summer_associate_is_graduate": true
   },
@@ -88,7 +91,10 @@
         "Summer Internship",
         "Sophomore",
         "Insights Program"
-      ]
+      ],
+      "search_page_caps": {
+        "Insights Program": 2
+      }
     }
   },
   {
@@ -107,7 +113,10 @@
         "Summer Internship",
         "Sophomore",
         "Insights Program"
-      ]
+      ],
+      "search_page_caps": {
+        "Insights Program": 2
+      }
     }
   },
   {
@@ -126,7 +135,10 @@
         "Summer Internship",
         "Sophomore",
         "Insights Program"
-      ]
+      ],
+      "search_page_caps": {
+        "Insights Program": 2
+      }
     }
   },
   {
