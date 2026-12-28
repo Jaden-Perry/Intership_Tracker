@@ -11,7 +11,7 @@ import json
 import re
 import sys
 from urllib.parse import urlparse
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 from classify import classify, is_candidate, is_non_us_location, is_full_time_role, is_graduate_level, is_engineering_role, is_equity_research
@@ -23,6 +23,9 @@ CONFIG_PATH = ROOT / "config" / "firms.json"
 TRACKED_PROGRAMS_PATH = ROOT / "config" / "tracked_programs.json"
 STATE_PATH = ROOT / "data" / "state.json"
 DASHBOARD_PATH = ROOT / "docs" / "dashboard.json"
+# Written only by scripts/local_workday.py (the user's Mac), read only here.
+LOCAL_READS_PATH = ROOT / "data" / "local_reads.json"
+LOCAL_FRESH_HOURS = 36
 
 STATUS_LABELS = {
     "open_now": "Open to me now",
@@ -90,6 +93,65 @@ def save_json(path: Path, data) -> None:
         f.write("\n")
 
 
+def build_entries(firm: dict, candidates: list, run_time: str) -> dict:
+    """Filter a firm's raw listings down to the ones the user wants, keyed by id."""
+    entries = {}
+    for cand in candidates:
+        if not is_candidate(cand["title"]):
+            continue  # e.g. unrelated full-time roles on a general job board
+        if is_full_time_role(cand["title"]):
+            continue  # e.g. "Manager, Performance Insights" matching bare "insight"
+        if is_engineering_role(cand["title"]):
+            continue  # user doesn't want engineering/IT roles
+        if is_graduate_level(cand["title"], firm.get("summer_associate_is_graduate", False)):
+            continue  # MBA/JD programs (incl. "Summer Associate"): not for an undergrad
+        if is_non_us_location(location_text(cand["title"], cand["url"], cand.get("location", ""))):
+            continue  # user only wants US postings
+        pid = posting_id(firm["id"], cand["url"])
+        status = classify(cand["title"])
+        if firm.get("info_page_source"):
+            # Links here are program info pages / job-board homepages, not
+            # individual postings, so we can't claim anything is open.
+            status = "unknown"
+        entries[pid] = {
+            "id": pid,
+            "firm": firm["name"],
+            "firm_id": firm["id"],
+            "category": firm["category"],
+            "title": cand["title"],
+            "url": cand["url"],
+            "status": status,
+            "track": "equity_research" if is_equity_research(cand["title"]) else None,
+            "first_seen": run_time,
+            "last_seen": run_time,
+            "currently_listed": True,
+        }
+    return entries
+
+
+def apply_local_reads(state: dict, local_reads: dict, active_firm_ids: set) -> None:
+    """Fold in what the Mac job read since the last run. Postings it found are
+    already emailed, so adding them to "seen" here also stops a second email."""
+    seen = state["seen"]
+    applied = state.setdefault("local_applied", {})
+    for firm_id, read in local_reads.items():
+        checked_at = read["checked_at"]
+        if firm_id not in active_firm_ids or checked_at <= applied.get(firm_id, ""):
+            continue
+        for pid, entry in read["postings"].items():
+            old = seen.get(pid)
+            if old is None:
+                seen[pid] = dict(entry)
+            elif old["last_seen"] < checked_at:
+                old.update(last_seen=checked_at, currently_listed=True,
+                           status=entry["status"], track=entry["track"])
+        if read["complete"]:
+            for pid, old in seen.items():
+                if old["firm_id"] == firm_id and pid not in read["postings"] and old["last_seen"] < checked_at:
+                    old["currently_listed"] = False
+        applied[firm_id] = checked_at
+
+
 def main():
     firms = load_json(CONFIG_PATH, [])
     tracked_programs = load_json(TRACKED_PROGRAMS_PATH, [])
@@ -101,6 +163,9 @@ def main():
     active_firm_ids = {f["id"] for f in firms}
     for pid in [p for p, e in seen.items() if e["firm_id"] not in active_firm_ids]:
         del seen[pid]
+
+    local_reads = load_json(LOCAL_READS_PATH, {})
+    apply_local_reads(state, local_reads, active_firm_ids)
 
     run_time = now_iso()
     new_postings = []
@@ -148,48 +213,19 @@ def main():
             # We read *a* page for this firm, but not the real job board.
             firm_status[-1] = {"firm": name, "status": "limited", "detail": firm["known_blind_spot"], "checked_at": run_time}
 
-        current_ids = set()
-        for cand in result.candidates:
-            if not is_candidate(cand["title"]):
-                continue  # e.g. unrelated full-time roles on a general job board
-            if is_full_time_role(cand["title"]):
-                continue  # e.g. "Manager, Performance Insights" matching bare "insight"
-            if is_engineering_role(cand["title"]):
-                continue  # user doesn't want engineering/IT roles
-            if is_graduate_level(cand["title"], firm.get("summer_associate_is_graduate", False)):
-                continue  # MBA/JD programs (incl. "Summer Associate"): not for an undergrad
-            if is_non_us_location(location_text(cand["title"], cand["url"], cand.get("location", ""))):
-                continue  # user only wants US postings
-            pid = posting_id(firm_id, cand["url"])
-            current_ids.add(pid)
-            status = classify(cand["title"])
-            if firm.get("info_page_source"):
-                # Links here are program info pages / job-board homepages, not
-                # individual postings, so we can't claim anything is open.
-                status = "unknown"
-
+        entries = build_entries(firm, result.candidates, run_time)
+        current_ids = set(entries)
+        for pid, entry in entries.items():
             existing = seen.get(pid)
             if existing is None:
-                entry = {
-                    "id": pid,
-                    "firm": name,
-                    "firm_id": firm_id,
-                    "category": category,
-                    "title": cand["title"],
-                    "url": cand["url"],
-                    "status": status,
-                    "track": "equity_research" if is_equity_research(cand["title"]) else None,
-                    "first_seen": run_time,
-                    "last_seen": run_time,
-                    "currently_listed": True,
-                }
                 seen[pid] = entry
+                status = entry["status"]
                 new_postings.append({**entry, "status_label": STATUS_LABELS.get(status, status)})
             else:
                 existing["last_seen"] = run_time
                 existing["currently_listed"] = True
-                existing["status"] = status  # re-classify in case title text changed
-                existing["track"] = "equity_research" if is_equity_research(cand["title"]) else None
+                existing["status"] = entry["status"]  # re-classify in case title text changed
+                existing["track"] = entry["track"]
 
         # Anything belonging to this firm not seen in this successful fetch is delisted.
         # A low-confidence read (e.g. a bot-check page instead of the job list)
@@ -205,6 +241,21 @@ def main():
     state["last_run"] = run_time
     state["firm_status"] = firm_status
     save_json(STATE_PATH, state)
+
+    # A firm GitHub couldn't read is still covered if the Mac read it recently.
+    # (Dashboard only; state keeps GitHub's own result.)
+    fresh_after = (datetime.now(timezone.utc) - timedelta(hours=LOCAL_FRESH_HOURS)).isoformat(timespec="seconds")
+    firm_ids_by_name = {f["name"]: f["id"] for f in firms}
+    shown_status = []
+    for status in firm_status:
+        firm_id = firm_ids_by_name.get(status["firm"])
+        read = local_reads.get(firm_id)
+        if (status["status"] in ("error", "low_confidence") and read
+                and read["complete"] and read["checked_at"] > fresh_after):
+            status = {"firm": status["firm"], "status": "ok", "detail": "Checked from your Mac",
+                      "checked_at": read["checked_at"]}
+            unverified_firm_ids.discard(firm_id)
+        shown_status.append(status)
 
     # Build dashboard buckets
     open_now = [{**e, "unverified": e["firm_id"] in unverified_firm_ids} for e in seen.values() if e["currently_listed"] and e["status"] == "open_now"]
@@ -226,7 +277,7 @@ def main():
         "opens_soon": opens_soon,
         "not_yet_eligible": not_yet_eligible,
         "needs_review": needs_review,
-        "firm_status": firm_status,
+        "firm_status": shown_status,
     }
     save_json(DASHBOARD_PATH, dashboard)
 

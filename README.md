@@ -107,3 +107,13 @@ view the dashboard against local data.
   `error` or `low_confidence` mean the scraper couldn't reliably read that
   page and the config may need adjusting (e.g. a changed URL, or a page
   that needs a different extraction approach).
+
+## Mac checker for Workday firms
+
+Workday rate-limits GitHub's servers, so `scripts/local_workday.py` also reads
+the Workday firms from a Mac at 9:30 and 17:30 (or on the next wake), emails
+anything new and pushes `data/local_reads.json`, which the hourly job merges in.
+
+- Set up (or repair): `bash mac/setup.sh`
+- Log: `~/.internship-tracker-mac/log.txt`
+- Remove: `bash mac/uninstall.sh`

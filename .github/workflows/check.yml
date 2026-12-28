@@ -53,7 +53,12 @@ jobs:
           git config user.email "actions@users.noreply.github.com"
           git add data/state.json docs/dashboard.json
           git diff --cached --quiet || git commit -m "Update postings data [skip ci]"
-          git push
+          # The Mac job pushes its own data file, possibly while this runs.
+          for i in 1 2 3 4 5; do
+            git push && exit 0
+            git pull --rebase origin main
+          done
+          exit 1
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
