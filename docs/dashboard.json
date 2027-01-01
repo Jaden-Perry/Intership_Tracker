@@ -1,6 +1,188 @@
 {
-  "generated_at": "2027-01-01T04:00:48+00:00",
+  "generated_at": "2027-01-01T05:01:01+00:00",
   "open_now": [
+    {
+      "id": "bdd90cab97ade692",
+      "firm": "Bank of America",
+      "firm_id": "bank_of_america",
+      "category": "bulge_bracket",
+      "title": "Global Corporate Banking Summer Analyst Program -  2028",
+      "url": "https://careers.bankofamerica.com/en-us/students/job-detail/15390/global-corporate-banking-summer-analyst-program-2028-multiple-locations",
+      "status": "open_now",
+      "track": null,
+      "first_seen": "2027-01-01T05:01:01+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
+      "currently_listed": true,
+      "unverified": false
+    },
+    {
+      "id": "ecfe76e002b4c7bb",
+      "firm": "Bank of America",
+      "firm_id": "bank_of_america",
+      "category": "bulge_bracket",
+      "title": "Global Infrastructure & Sustainable Finance Summer Analyst Program - 2028",
+      "url": "https://careers.bankofamerica.com/en-us/students/job-detail/15355/global-infrastructure-sustainable-finance-summer-analyst-program-2028-new-york-new-york-united-states",
+      "status": "open_now",
+      "track": null,
+      "first_seen": "2027-01-01T05:01:01+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
+      "currently_listed": true,
+      "unverified": false
+    },
+    {
+      "id": "4603da26022cd988",
+      "firm": "Bank of America",
+      "firm_id": "bank_of_america",
+      "category": "bulge_bracket",
+      "title": "Global Investment Banking Summer Analyst Program -  2028",
+      "url": "https://careers.bankofamerica.com/en-us/students/job-detail/15301/global-investment-banking-summer-analyst-program-2028-multiple-locations",
+      "status": "open_now",
+      "track": null,
+      "first_seen": "2027-01-01T05:01:01+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
+      "currently_listed": true,
+      "unverified": false
+    },
+    {
+      "id": "c566fc87bf51f75d",
+      "firm": "Bank of America",
+      "firm_id": "bank_of_america",
+      "category": "bulge_bracket",
+      "title": "Global Markets Public Sector Banking Summer Credit Analyst Program -2028",
+      "url": "https://careers.bankofamerica.com/en-us/students/job-detail/15361/global-markets-public-sector-banking-summer-credit-analyst-program-2028-multiple-locations",
+      "status": "open_now",
+      "track": null,
+      "first_seen": "2027-01-01T05:01:01+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
+      "currently_listed": true,
+      "unverified": false
+    },
+    {
+      "id": "e37b312e13a4b97e",
+      "firm": "Bank of America",
+      "firm_id": "bank_of_america",
+      "category": "bulge_bracket",
+      "title": "Global Markets Sales & Trading Rotational Summer Analyst Program - 2028",
+      "url": "https://careers.bankofamerica.com/en-us/students/job-detail/15367/global-markets-sales-trading-rotational-summer-analyst-program-2028-new-york-new-york-united-states",
+      "status": "open_now",
+      "track": null,
+      "first_seen": "2027-01-01T05:01:01+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
+      "currently_listed": true,
+      "unverified": false
+    },
+    {
+      "id": "4fc1413ea97853c9",
+      "firm": "Bank of America",
+      "firm_id": "bank_of_america",
+      "category": "bulge_bracket",
+      "title": "Global Research Summer Analyst Program - 2028",
+      "url": "https://careers.bankofamerica.com/en-us/students/job-detail/15356/global-research-summer-analyst-program-2028-new-york-new-york-united-states",
+      "status": "open_now",
+      "track": null,
+      "first_seen": "2027-01-01T05:01:01+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
+      "currently_listed": true,
+      "unverified": false
+    },
+    {
+      "id": "e5801cec015a42c3",
+      "firm": "Bank of America",
+      "firm_id": "bank_of_america",
+      "category": "bulge_bracket",
+      "title": "Latin America Investment Banking Summer Analyst Program - 2028",
+      "url": "https://careers.bankofamerica.com/en-us/students/job-detail/15300/latin-america-investment-banking-summer-analyst-program-2028-new-york-new-york-united-states",
+      "status": "open_now",
+      "track": null,
+      "first_seen": "2027-01-01T05:01:01+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
+      "currently_listed": true,
+      "unverified": false
+    },
+    {
+      "id": "cb3d3fbe2cd4f725",
+      "firm": "Bank of America",
+      "firm_id": "bank_of_america",
+      "category": "bulge_bracket",
+      "title": "Public Finance Summer Analyst Program - 2028",
+      "url": "https://careers.bankofamerica.com/en-us/students/job-detail/15376/public-finance-summer-analyst-program-2028-multiple-locations",
+      "status": "open_now",
+      "track": null,
+      "first_seen": "2027-01-01T05:01:01+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
+      "currently_listed": true,
+      "unverified": false
+    },
+    {
+      "id": "bb358da521dc80eb",
+      "firm": "Bank of America",
+      "firm_id": "bank_of_america",
+      "category": "bulge_bracket",
+      "title": "Structured Finance Banking Summer Analyst Program \u2013 2028",
+      "url": "https://careers.bankofamerica.com/en-us/students/job-detail/15374/structured-finance-banking-summer-analyst-program-x2013-2028-multiple-locations",
+      "status": "open_now",
+      "track": null,
+      "first_seen": "2027-01-01T05:01:01+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
+      "currently_listed": true,
+      "unverified": false
+    },
+    {
+      "id": "b347fed53c6d46a4",
+      "firm": "Bank of America",
+      "firm_id": "bank_of_america",
+      "category": "bulge_bracket",
+      "title": "Wealth Management Summer Analyst Program \u2013 Merrill Wealth Management \u2013 ADP Client Associate 2028",
+      "url": "https://careers.bankofamerica.com/en-us/students/job-detail/15375/wealth-management-summer-analyst-program-x2013-merrill-wealth-management-x2013-adp-client-associate-2028-multiple-locations",
+      "status": "open_now",
+      "track": null,
+      "first_seen": "2027-01-01T05:01:01+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
+      "currently_listed": true,
+      "unverified": false
+    },
+    {
+      "id": "d593c22d0e55106d",
+      "firm": "Bank of America",
+      "firm_id": "bank_of_america",
+      "category": "bulge_bracket",
+      "title": "Wealth Management Summer Analyst Program \u2013 Merrill Wealth Management \u2013 Client Associate 2028",
+      "url": "https://careers.bankofamerica.com/en-us/students/job-detail/15362/wealth-management-summer-analyst-program-x2013-merrill-wealth-management-x2013-client-associate-2028-multiple-locations",
+      "status": "open_now",
+      "track": null,
+      "first_seen": "2027-01-01T05:01:01+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
+      "currently_listed": true,
+      "unverified": false
+    },
+    {
+      "id": "cb53ab94146946b1",
+      "firm": "Bank of America",
+      "firm_id": "bank_of_america",
+      "category": "bulge_bracket",
+      "title": "Wealth Management Summer Analyst Program - Chief Investment Office, Investment Solutions Group, and Merrill Home Office 2028",
+      "url": "https://careers.bankofamerica.com/en-us/students/job-detail/15353/wealth-management-summer-analyst-program-chief-investment-office-investment-solutions-group-and-merrill-home-office-2028-multiple-locations",
+      "status": "open_now",
+      "track": null,
+      "first_seen": "2027-01-01T05:01:01+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
+      "currently_listed": true,
+      "unverified": false
+    },
+    {
+      "id": "5d7c72fa3e30fffb",
+      "firm": "Bank of America",
+      "firm_id": "bank_of_america",
+      "category": "bulge_bracket",
+      "title": "Wealth Management Summer Analyst Program - Private Bank 2028",
+      "url": "https://careers.bankofamerica.com/en-us/students/job-detail/15348/wealth-management-summer-analyst-program-private-bank-2028-multiple-locations",
+      "status": "open_now",
+      "track": null,
+      "first_seen": "2027-01-01T05:01:01+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
+      "currently_listed": true,
+      "unverified": false
+    },
     {
       "id": "fcf3f3e5612cf4cf",
       "firm": "JPMorgan Chase",
@@ -11,7 +193,7 @@
       "status": "open_now",
       "track": null,
       "first_seen": "2026-12-28T06:00:54+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "unverified": false
     },
@@ -25,7 +207,7 @@
       "status": "open_now",
       "track": null,
       "first_seen": "2026-12-28T06:00:54+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "unverified": false
     },
@@ -501,7 +683,7 @@
       "status": "open_now",
       "track": null,
       "first_seen": "2026-12-01T18:04:37+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "unverified": false
     },
@@ -515,7 +697,7 @@
       "status": "open_now",
       "track": null,
       "first_seen": "2026-12-01T18:04:37+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "unverified": false
     },
@@ -529,7 +711,7 @@
       "status": "open_now",
       "track": null,
       "first_seen": "2026-12-01T18:04:37+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "unverified": false
     },
@@ -543,7 +725,7 @@
       "status": "open_now",
       "track": null,
       "first_seen": "2026-12-01T18:04:37+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "unverified": false
     },
@@ -557,7 +739,7 @@
       "status": "open_now",
       "track": null,
       "first_seen": "2026-12-01T18:04:37+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "unverified": false
     },
@@ -571,7 +753,7 @@
       "status": "open_now",
       "track": null,
       "first_seen": "2026-12-01T18:04:37+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "unverified": false
     },
@@ -683,7 +865,7 @@
       "status": "open_now",
       "track": null,
       "first_seen": "2026-12-01T15:00:48+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "unverified": false
     },
@@ -697,7 +879,7 @@
       "status": "open_now",
       "track": null,
       "first_seen": "2026-11-30T17:00:42+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "unverified": false
     },
@@ -711,7 +893,7 @@
       "status": "open_now",
       "track": null,
       "first_seen": "2026-11-30T17:00:42+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "unverified": false
     },
@@ -725,7 +907,7 @@
       "status": "open_now",
       "track": null,
       "first_seen": "2026-11-30T17:00:42+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "unverified": false
     },
@@ -739,7 +921,7 @@
       "status": "open_now",
       "track": null,
       "first_seen": "2026-11-30T17:00:42+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "unverified": false
     },
@@ -753,7 +935,7 @@
       "status": "open_now",
       "track": null,
       "first_seen": "2026-11-30T17:00:42+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "unverified": false
     },
@@ -767,7 +949,7 @@
       "status": "open_now",
       "track": null,
       "first_seen": "2026-11-30T17:00:42+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "unverified": false
     },
@@ -781,7 +963,7 @@
       "status": "open_now",
       "track": null,
       "first_seen": "2026-11-30T17:00:42+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "unverified": false
     },
@@ -795,7 +977,7 @@
       "status": "open_now",
       "track": null,
       "first_seen": "2026-11-30T17:00:42+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "unverified": false
     },
@@ -809,7 +991,7 @@
       "status": "open_now",
       "track": null,
       "first_seen": "2026-11-30T17:00:42+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "unverified": false
     },
@@ -864,7 +1046,21 @@
       "url": "https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardStudentCareers/job/6801",
       "status": "open_now",
       "first_seen": "2026-11-11T17:01:03+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
+      "currently_listed": true,
+      "track": null,
+      "unverified": false
+    },
+    {
+      "id": "8e157d557d8c807e",
+      "firm": "Bank of America",
+      "firm_id": "bank_of_america",
+      "category": "bulge_bracket",
+      "title": "Global Investment Banking Summer Analyst Program 2028 - Energy",
+      "url": "https://careers.bankofamerica.com/en-us/students/job-detail/15270/global-investment-banking-summer-analyst-program-2028-energy-houston-texas-united-states",
+      "status": "open_now",
+      "first_seen": "2026-11-06T00:00:40+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "track": null,
       "unverified": false
@@ -892,7 +1088,7 @@
       "url": "https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardStudentCareers/job/6750",
       "status": "open_now",
       "first_seen": "2026-10-31T16:12:12+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "track": null,
       "unverified": false
@@ -906,7 +1102,7 @@
       "url": "https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardStudentCareers/job/6752",
       "status": "open_now",
       "first_seen": "2026-10-31T16:12:12+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "track": null,
       "unverified": false
@@ -920,7 +1116,7 @@
       "url": "https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardStudentCareers/job/6753",
       "status": "open_now",
       "first_seen": "2026-10-31T16:12:12+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "track": null,
       "unverified": false
@@ -934,7 +1130,7 @@
       "url": "https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardStudentCareers/job/6757",
       "status": "open_now",
       "first_seen": "2026-10-31T16:12:12+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "track": null,
       "unverified": false
@@ -948,7 +1144,7 @@
       "url": "https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardStudentCareers/job/6762",
       "status": "open_now",
       "first_seen": "2026-10-31T16:12:12+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "track": null,
       "unverified": false
@@ -962,7 +1158,7 @@
       "url": "https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardStudentCareers/job/6764",
       "status": "open_now",
       "first_seen": "2026-10-31T16:12:12+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "track": null,
       "unverified": false
@@ -976,7 +1172,7 @@
       "url": "https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardStudentCareers/job/6765",
       "status": "open_now",
       "first_seen": "2026-10-31T16:12:12+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "track": null,
       "unverified": false
@@ -990,7 +1186,7 @@
       "url": "https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardStudentCareers/job/6766",
       "status": "open_now",
       "first_seen": "2026-10-31T16:12:12+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "track": null,
       "unverified": false
@@ -1004,7 +1200,7 @@
       "url": "https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardStudentCareers/job/6767",
       "status": "open_now",
       "first_seen": "2026-10-31T16:12:12+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "track": null,
       "unverified": false
@@ -1018,7 +1214,7 @@
       "url": "https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardStudentCareers/job/6768",
       "status": "open_now",
       "first_seen": "2026-10-31T16:12:12+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "track": null,
       "unverified": false
@@ -1191,7 +1387,7 @@
       "status": "not_yet_eligible",
       "track": null,
       "first_seen": "2026-12-15T21:00:43+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "unverified": false
     },
@@ -1246,7 +1442,7 @@
       "url": "https://jobs.citi.com/job/jacksonville/u-s-consumer-cards-summer-analyst-jacksonville-fl-usa-2027/287/103579436800",
       "status": "not_yet_eligible",
       "first_seen": "2026-11-21T00:00:38+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "track": null,
       "unverified": false
@@ -1260,7 +1456,7 @@
       "url": "https://jobs.citi.com/job/new-york/u-s-consumer-cards-summer-analyst-new-york-usa-2027/287/103579436672",
       "status": "not_yet_eligible",
       "first_seen": "2026-11-21T00:00:38+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "track": null,
       "unverified": false
@@ -1274,7 +1470,7 @@
       "url": "https://higher.gs.com/roles/171549",
       "status": "not_yet_eligible",
       "first_seen": "2026-10-31T16:12:12+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "track": null,
       "unverified": false
@@ -1288,7 +1484,7 @@
       "url": "https://higher.gs.com/roles/171563",
       "status": "not_yet_eligible",
       "first_seen": "2026-10-31T16:12:12+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "track": null,
       "unverified": false
@@ -1302,7 +1498,7 @@
       "url": "https://higher.gs.com/roles/171551",
       "status": "not_yet_eligible",
       "first_seen": "2026-10-31T16:12:12+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "track": null,
       "unverified": false
@@ -1316,7 +1512,7 @@
       "url": "https://higher.gs.com/roles/171534",
       "status": "not_yet_eligible",
       "first_seen": "2026-10-31T16:12:12+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "track": null,
       "unverified": false
@@ -1330,7 +1526,7 @@
       "url": "https://higher.gs.com/roles/171547",
       "status": "not_yet_eligible",
       "first_seen": "2026-10-31T16:12:12+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "track": null,
       "unverified": false
@@ -1344,7 +1540,7 @@
       "url": "https://higher.gs.com/roles/171550",
       "status": "not_yet_eligible",
       "first_seen": "2026-10-31T16:12:12+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "track": null,
       "unverified": false
@@ -1358,7 +1554,7 @@
       "url": "https://higher.gs.com/roles/171532",
       "status": "not_yet_eligible",
       "first_seen": "2026-10-31T16:12:12+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "track": null,
       "unverified": false
@@ -1372,7 +1568,7 @@
       "url": "https://higher.gs.com/roles/171548",
       "status": "not_yet_eligible",
       "first_seen": "2026-10-31T16:12:12+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "track": null,
       "unverified": false
@@ -1386,7 +1582,7 @@
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210774038",
       "status": "not_yet_eligible",
       "first_seen": "2026-10-31T16:12:12+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "track": null,
       "unverified": false
@@ -1400,7 +1596,7 @@
       "url": "https://jobs.citi.com/job/irving/functions-internal-audit-summer-analyst-dallas-usa-2027/287/102161039088",
       "status": "not_yet_eligible",
       "first_seen": "2026-10-31T16:12:12+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "track": null,
       "unverified": false
@@ -1414,7 +1610,7 @@
       "url": "https://higher.gs.com/roles/155814",
       "status": "not_yet_eligible",
       "first_seen": "2026-09-21T17:00:40+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "track": null,
       "unverified": false
@@ -1428,7 +1624,7 @@
       "url": "https://higher.gs.com/roles/170724",
       "status": "not_yet_eligible",
       "first_seen": "2026-08-21T15:00:42+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "track": null,
       "unverified": false
@@ -1442,7 +1638,7 @@
       "url": "https://higher.gs.com/roles/164004",
       "status": "not_yet_eligible",
       "first_seen": "2026-08-21T15:00:42+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "track": null,
       "unverified": false
@@ -1456,7 +1652,7 @@
       "url": "https://higher.gs.com/roles/164003",
       "status": "not_yet_eligible",
       "first_seen": "2026-08-21T15:00:42+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "track": null,
       "unverified": false
@@ -1470,7 +1666,7 @@
       "url": "https://jobs.citi.com/job/mississauga/functions-internal-audit-summer-analyst-mississauga-on-2027/287/93639707120",
       "status": "not_yet_eligible",
       "first_seen": "2026-08-07T17:43:17+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "track": null,
       "unverified": false
@@ -1501,7 +1697,7 @@
       "status": "unknown",
       "track": null,
       "first_seen": "2026-12-30T15:33:07+00:00",
-      "last_seen": "2027-01-01T01:00:59+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "unverified": false
     },
@@ -1515,7 +1711,7 @@
       "status": "unknown",
       "track": null,
       "first_seen": "2026-12-29T23:32:57+00:00",
-      "last_seen": "2027-01-01T01:00:59+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "unverified": false
     },
@@ -1529,7 +1725,7 @@
       "status": "unknown",
       "track": null,
       "first_seen": "2026-12-29T23:32:57+00:00",
-      "last_seen": "2027-01-01T01:00:59+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "unverified": false
     },
@@ -1543,7 +1739,7 @@
       "status": "unknown",
       "track": null,
       "first_seen": "2026-12-29T23:32:57+00:00",
-      "last_seen": "2027-01-01T01:00:59+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "unverified": false
     },
@@ -1557,7 +1753,7 @@
       "status": "unknown",
       "track": null,
       "first_seen": "2026-12-29T23:32:57+00:00",
-      "last_seen": "2027-01-01T01:00:59+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "unverified": false
     },
@@ -1571,7 +1767,7 @@
       "status": "unknown",
       "track": null,
       "first_seen": "2026-12-29T23:32:57+00:00",
-      "last_seen": "2027-01-01T01:00:59+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "unverified": false
     },
@@ -1655,7 +1851,7 @@
       "status": "unknown",
       "track": null,
       "first_seen": "2026-12-21T16:00:44+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "unverified": false
     },
@@ -1683,7 +1879,7 @@
       "status": "unknown",
       "track": null,
       "first_seen": "2026-12-11T22:00:55+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "unverified": false
     },
@@ -1697,7 +1893,7 @@
       "status": "unknown",
       "track": null,
       "first_seen": "2026-12-03T18:01:21+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "unverified": false
     },
@@ -1711,7 +1907,7 @@
       "status": "unknown",
       "track": null,
       "first_seen": "2026-12-03T17:00:48+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "unverified": false
     },
@@ -1738,7 +1934,7 @@
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811409",
       "status": "unknown",
       "first_seen": "2026-11-24T17:00:40+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "track": null,
       "unverified": false
@@ -1752,7 +1948,7 @@
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811687",
       "status": "unknown",
       "first_seen": "2026-11-24T17:00:40+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "track": null,
       "unverified": false
@@ -1766,7 +1962,7 @@
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811859",
       "status": "unknown",
       "first_seen": "2026-11-24T17:00:40+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "track": null,
       "unverified": false
@@ -1780,7 +1976,7 @@
       "url": "https://higher.gs.com/roles/189403",
       "status": "unknown",
       "first_seen": "2026-11-18T23:00:46+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "track": null,
       "unverified": false
@@ -1794,7 +1990,7 @@
       "url": "https://higher.gs.com/roles/171546",
       "status": "unknown",
       "first_seen": "2026-10-31T16:12:12+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "track": null,
       "unverified": false
@@ -1808,7 +2004,7 @@
       "url": "https://higher.gs.com/roles/171535",
       "status": "unknown",
       "first_seen": "2026-10-31T16:12:12+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "track": null,
       "unverified": false
@@ -1822,7 +2018,7 @@
       "url": "https://higher.gs.com/roles/171552",
       "status": "unknown",
       "first_seen": "2026-10-31T16:12:12+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "track": null,
       "unverified": false
@@ -1836,7 +2032,7 @@
       "url": "https://higher.gs.com/roles/171566",
       "status": "unknown",
       "first_seen": "2026-10-31T16:12:12+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "track": null,
       "unverified": false
@@ -1850,7 +2046,7 @@
       "url": "https://higher.gs.com/roles/151753",
       "status": "unknown",
       "first_seen": "2026-10-31T16:12:12+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "track": null,
       "unverified": false
@@ -1864,7 +2060,7 @@
       "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210774061",
       "status": "unknown",
       "first_seen": "2026-10-31T16:12:12+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "track": null,
       "unverified": false
@@ -2004,7 +2200,7 @@
       "url": "https://troweprice.gr8people.com/jobs/21957/2027-client-services-internship-program",
       "status": "unknown",
       "first_seen": "2026-09-25T14:00:53+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "track": null,
       "unverified": false
@@ -2018,7 +2214,7 @@
       "url": "https://troweprice.gr8people.com/jobs/21961/2027-controllers-global-tax-group-internship-program",
       "status": "unknown",
       "first_seen": "2026-09-25T14:00:53+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "track": null,
       "unverified": false
@@ -2032,7 +2228,7 @@
       "url": "https://troweprice.gr8people.com/jobs/21964/2027-fund-accounting-internship-program",
       "status": "unknown",
       "first_seen": "2026-09-25T14:00:53+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "track": null,
       "unverified": false
@@ -2046,7 +2242,7 @@
       "url": "https://troweprice.gr8people.com/jobs/21963/2027-investment-operations-internship-program",
       "status": "unknown",
       "first_seen": "2026-09-25T14:00:53+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "track": null,
       "unverified": false
@@ -2060,7 +2256,7 @@
       "url": "https://troweprice.gr8people.com/jobs/21956/2027-quantitative-equity-investing-internship-program",
       "status": "unknown",
       "first_seen": "2026-09-25T14:00:53+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "track": null,
       "unverified": false
@@ -2144,7 +2340,7 @@
       "url": "https://evercore.tal.net/vx/lang-en-GB/mobile-0/channel-1/appcentre-ext/brand-6/xf-924ebfe78427/candidate/jobboard/vacancy/2/adv/",
       "status": "unknown",
       "first_seen": "2026-09-09T20:04:41+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "track": null,
       "unverified": false
@@ -2326,7 +2522,7 @@
       "url": "https://careers.blackrock.com/students-and-graduates",
       "status": "unknown",
       "first_seen": "2026-09-08T22:25:25+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "track": null,
       "unverified": false
@@ -2340,7 +2536,7 @@
       "url": "https://flows.beamery.com/blackrock/earlycareers",
       "status": "unknown",
       "first_seen": "2026-09-08T22:25:25+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "track": null,
       "unverified": false
@@ -2354,7 +2550,7 @@
       "url": "https://troweprice.gr8people.com/jobs/21960/2027-business-enablement-internship-program",
       "status": "unknown",
       "first_seen": "2026-09-08T22:25:25+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "track": null,
       "unverified": false
@@ -2368,7 +2564,7 @@
       "url": "https://troweprice.gr8people.com/jobs/21958/2027-global-product-internship-program",
       "status": "unknown",
       "first_seen": "2026-09-08T22:25:25+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "track": null,
       "unverified": false
@@ -2382,7 +2578,7 @@
       "url": "https://troweprice.gr8people.com/jobs/21959/2027-procurement-internship-program",
       "status": "unknown",
       "first_seen": "2026-09-08T22:25:25+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "track": null,
       "unverified": false
@@ -2396,7 +2592,7 @@
       "url": "https://higher.gs.com/roles/183734",
       "status": "unknown",
       "first_seen": "2026-09-08T20:00:49+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "track": null,
       "unverified": false
@@ -2410,7 +2606,7 @@
       "url": "https://higher.gs.com/roles/183732",
       "status": "unknown",
       "first_seen": "2026-09-08T20:00:49+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "track": null,
       "unverified": false
@@ -2424,7 +2620,7 @@
       "url": "https://higher.gs.com/roles/183733",
       "status": "unknown",
       "first_seen": "2026-09-08T20:00:49+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "track": null,
       "unverified": false
@@ -2438,7 +2634,7 @@
       "url": "https://higher.gs.com/roles/183735",
       "status": "unknown",
       "first_seen": "2026-09-08T20:00:49+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "track": null,
       "unverified": false
@@ -2452,7 +2648,7 @@
       "url": "https://higher.gs.com/roles/183724",
       "status": "unknown",
       "first_seen": "2026-09-08T20:00:49+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "track": null,
       "unverified": false
@@ -2466,7 +2662,7 @@
       "url": "https://www.bairdcareers.com/internships/firmwide-intern-program/",
       "status": "unknown",
       "first_seen": "2026-09-08T20:00:49+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "track": null,
       "unverified": false
@@ -2480,7 +2676,7 @@
       "url": "https://www.bairdcareers.com/internships/global-investment-banking-intern-program-us/",
       "status": "unknown",
       "first_seen": "2026-09-08T20:00:49+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "track": null,
       "unverified": false
@@ -2494,7 +2690,7 @@
       "url": "https://www.bairdcareers.com/internships/global-investment-banking-intern-programme-europe/",
       "status": "unknown",
       "first_seen": "2026-09-08T20:00:49+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "track": null,
       "unverified": false
@@ -2508,7 +2704,7 @@
       "url": "https://www.morganstanley.com/people-opportunities/students-graduates",
       "status": "unknown",
       "first_seen": "2026-08-06T19:40:29+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "track": null,
       "unverified": false
@@ -2522,7 +2718,7 @@
       "url": "https://jobs.citi.com/early-career-programs",
       "status": "unknown",
       "first_seen": "2026-08-06T19:40:29+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "track": null,
       "unverified": false
@@ -2536,7 +2732,7 @@
       "url": "https://citi.eightfold.ai/careers/join?jtn_form_id=jtn-early-career",
       "status": "unknown",
       "first_seen": "2026-08-06T19:40:29+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "track": null,
       "unverified": false
@@ -2550,7 +2746,7 @@
       "url": "https://www.moelis.com/careers/explore-opportunities/?tab=students-and-graduates",
       "status": "unknown",
       "first_seen": "2026-08-06T19:40:29+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "track": null,
       "unverified": false
@@ -2564,7 +2760,7 @@
       "url": "https://moelis-careers.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/user-7/xf-69860b0d6b25/wid-2/candidate",
       "status": "unknown",
       "first_seen": "2026-08-06T19:40:29+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "track": null,
       "unverified": false
@@ -2578,7 +2774,7 @@
       "url": "https://www.rothschildandco.com/en/careers/students-and-graduates/",
       "status": "unknown",
       "first_seen": "2026-08-06T19:40:29+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "track": null,
       "unverified": false
@@ -2592,7 +2788,7 @@
       "url": "https://www.rothschildandco.com/en/careers/students-and-graduates/early-insights/",
       "status": "unknown",
       "first_seen": "2026-08-06T19:40:29+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "track": null,
       "unverified": false
@@ -2606,7 +2802,7 @@
       "url": "https://www.rothschildandco.com/en/careers/students-and-graduates/opportunities/?taxonomy_1155=724",
       "status": "unknown",
       "first_seen": "2026-08-06T19:40:29+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "track": null,
       "unverified": false
@@ -2620,7 +2816,7 @@
       "url": "https://www.rothschildandco.com/en/careers/students-and-graduates/opportunities/?taxonomy_1155=725",
       "status": "unknown",
       "first_seen": "2026-08-06T19:40:29+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "track": null,
       "unverified": false
@@ -2634,7 +2830,7 @@
       "url": "https://www.morganstanley.com/people-opportunities/students-graduates",
       "status": "unknown",
       "first_seen": "2026-08-06T19:40:29+00:00",
-      "last_seen": "2027-01-01T04:00:48+00:00",
+      "last_seen": "2027-01-01T05:01:01+00:00",
       "currently_listed": true,
       "track": null,
       "unverified": false
@@ -2644,27 +2840,27 @@
     {
       "firm": "Goldman Sachs",
       "status": "ok",
-      "checked_at": "2027-01-01T04:00:48+00:00"
+      "checked_at": "2027-01-01T05:01:01+00:00"
     },
     {
       "firm": "JPMorgan Chase",
       "status": "ok",
-      "checked_at": "2027-01-01T04:00:48+00:00"
+      "checked_at": "2027-01-01T05:01:01+00:00"
     },
     {
       "firm": "Bank of America",
       "status": "ok",
-      "checked_at": "2027-01-01T04:00:48+00:00"
+      "checked_at": "2027-01-01T05:01:01+00:00"
     },
     {
       "firm": "Morgan Stanley (Investment Banking)",
       "status": "ok",
-      "checked_at": "2027-01-01T04:00:48+00:00"
+      "checked_at": "2027-01-01T05:01:01+00:00"
     },
     {
       "firm": "Citi",
       "status": "ok",
-      "checked_at": "2027-01-01T04:00:48+00:00"
+      "checked_at": "2027-01-01T05:01:01+00:00"
     },
     {
       "firm": "Wells Fargo",
@@ -2694,13 +2890,13 @@
       "firm": "Evercore",
       "status": "limited",
       "detail": "Evercore's job board (evercore.tal.net) shows a 'confirm you're a real person' check to automated readers, so postings here are often unreadable. Check the board manually.",
-      "checked_at": "2027-01-01T04:00:48+00:00"
+      "checked_at": "2027-01-01T05:01:01+00:00"
     },
     {
       "firm": "Moelis & Company",
       "status": "limited",
       "detail": "Moelis's real job board (moelis-careers.tal.net) shows a 'confirm you're a real person' check to automated readers; only the static info page is read here, so new postings (e.g. 2028 Summer Analyst) are not seen. Check the board manually.",
-      "checked_at": "2027-01-01T04:00:48+00:00"
+      "checked_at": "2027-01-01T05:01:01+00:00"
     },
     {
       "firm": "PJT Partners",
@@ -2711,18 +2907,18 @@
     {
       "firm": "Lazard",
       "status": "ok",
-      "checked_at": "2027-01-01T04:00:48+00:00"
+      "checked_at": "2027-01-01T05:01:01+00:00"
     },
     {
       "firm": "Centerview Partners",
       "status": "ok",
-      "checked_at": "2027-01-01T04:00:48+00:00"
+      "checked_at": "2027-01-01T05:01:01+00:00"
     },
     {
       "firm": "Rothschild & Co",
       "status": "limited",
       "detail": "Rothschild's real job board (rothschildandco.tal.net) shows a 'confirm you're a real person' check to automated readers; only the static info page is read here, so new postings are not seen. Check the board manually.",
-      "checked_at": "2027-01-01T04:00:48+00:00"
+      "checked_at": "2027-01-01T05:01:01+00:00"
     },
     {
       "firm": "Guggenheim Securities",
@@ -2732,7 +2928,7 @@
     {
       "firm": "Morgan Stanley Wealth Management",
       "status": "ok",
-      "checked_at": "2027-01-01T04:00:48+00:00"
+      "checked_at": "2027-01-01T05:01:01+00:00"
     },
     {
       "firm": "Houlihan Lokey",
@@ -2743,18 +2939,18 @@
       "firm": "Perella Weinberg Partners",
       "status": "low_confidence",
       "detail": "Page returned little content \u2014 scrape may be incomplete; verify config/firms.json URL.",
-      "checked_at": "2027-01-01T04:00:48+00:00"
+      "checked_at": "2027-01-01T05:01:01+00:00"
     },
     {
       "firm": "William Blair",
       "status": "ok",
-      "checked_at": "2027-01-01T04:00:48+00:00"
+      "checked_at": "2027-01-01T05:01:01+00:00"
     },
     {
       "firm": "Robert W. Baird",
       "status": "limited",
       "detail": "Baird's careers site (bairdcareers.com) sits behind a Cloudflare check and applications run through Workday/Handshake, so new postings are not reliably seen here. Check the site manually.",
-      "checked_at": "2027-01-01T04:00:48+00:00"
+      "checked_at": "2027-01-01T05:01:01+00:00"
     },
     {
       "firm": "Harris Williams",
@@ -2765,7 +2961,7 @@
     {
       "firm": "Jefferies",
       "status": "ok",
-      "checked_at": "2027-01-01T04:00:48+00:00"
+      "checked_at": "2027-01-01T05:01:01+00:00"
     },
     {
       "firm": "Piper Sandler",
@@ -2781,17 +2977,17 @@
     {
       "firm": "Qatalyst Partners",
       "status": "ok",
-      "checked_at": "2027-01-01T04:00:48+00:00"
+      "checked_at": "2027-01-01T05:01:01+00:00"
     },
     {
       "firm": "Solomon Partners",
       "status": "ok",
-      "checked_at": "2027-01-01T04:00:48+00:00"
+      "checked_at": "2027-01-01T05:01:01+00:00"
     },
     {
       "firm": "BlackRock",
       "status": "ok",
-      "checked_at": "2027-01-01T04:00:48+00:00"
+      "checked_at": "2027-01-01T05:01:01+00:00"
     },
     {
       "firm": "Fidelity Investments",
@@ -2814,7 +3010,7 @@
     {
       "firm": "T. Rowe Price",
       "status": "ok",
-      "checked_at": "2027-01-01T04:00:48+00:00"
+      "checked_at": "2027-01-01T05:01:01+00:00"
     },
     {
       "firm": "Capital Group",
@@ -2842,7 +3038,7 @@
     {
       "firm": "Janus Henderson",
       "status": "ok",
-      "checked_at": "2027-01-01T04:00:48+00:00"
+      "checked_at": "2027-01-01T05:01:01+00:00"
     },
     {
       "firm": "RBC Capital Markets",
@@ -2860,7 +3056,7 @@
       "firm": "Stifel / KBW",
       "status": "error",
       "detail": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://careers-stifel.icims.com/jobs/search?ss=1&searchKeyword=summer&in_iframe=1\nCall log:\n  - navigating to \"https://careers-stifel.icims.com/jobs/search?ss=1&searchKeyword=summer&in_iframe=1\", waiting until \"domcontentloaded\"\n",
-      "checked_at": "2027-01-01T04:00:48+00:00"
+      "checked_at": "2027-01-01T05:01:01+00:00"
     }
   ]
 }
